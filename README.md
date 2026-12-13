@@ -54,7 +54,7 @@ Pooja Yadav
 ![Dashboard 1](LINK.png)
 
 ### Dashboard Image 2
-![Dashboard 2](link2.png)
+![Dashboard 2](link 2.png)
 
 ### Dashboard Image 3
 ![Dashboard 3](link3.png)
