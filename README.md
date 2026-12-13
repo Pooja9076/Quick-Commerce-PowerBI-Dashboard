@@ -47,3 +47,30 @@ This project helped me improve my practical knowledge of Power BI, data visualiz
 Created By
 
 Pooja Yadav
+
+## Dashboard Preview
+
+### Dashboard Image 1
+![Dashboard 1](LINK.png)
+
+### Dashboard Image 2
+![Dashboard 2](link2.png)
+
+### Dashboard Image 3
+![Dashboard 3](link3.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
